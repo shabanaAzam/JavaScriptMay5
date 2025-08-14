@@ -1,0 +1,170 @@
+/* .main{
+    border: 5px solid red;
+    padding: 58px;
+}
+.main h1{
+    text-align: center;
+    font-size: 70px;
+    color: red;
+}
+/* <..... 1199px , 991px , 767px , 565px ....> */
+
+@media screen and (max-width:1199px) {
+    .main {
+        border-color: blue;
+    }
+
+    .main h1 {
+        color: blue;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .main {
+        border-color: rgb(255, 0, 89);
+    }
+
+    .main h1 {
+        color: rgb(255, 0, 89);
+    }
+}
+
+@media screen and (max-width:767px) {
+    .main {
+        border-color: yellow;
+    }
+
+    .main h1 {
+        color: yellow;
+    }
+}
+
+@media screen and (max-width:565px) {
+    .main {
+        border-color: green;
+    }
+
+    .main h1 {
+        color: green;
+    }
+}
+
+*/ .container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.top-bottom-padding {
+    padding-top: 100px;
+    padding-bottom: 100px;
+} 
+
+.section-padding {
+    padding-left: 85px;
+    padding-right: 85px;
+
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+ .jc-between {
+    justify-content: space-between;
+}
+
+.jc-end {
+    justify-content: flex-end;
+}
+.jc-start{
+    justify-content: flex-start;
+    color: blue;
+    
+} 
+
+/* .....common element.... */
+
+ul li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ....navbaar... */
+
+nav {
+    background-color: burlywood;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+nav.logo {
+    width: 10%;
+}
+
+nav .logo span {
+    font-size: 48px;
+    font-style: italic;
+    text-shadow: 5px 1px 3px red;
+}
+
+.navLinks ul li {
+    margin: 0 10px;
+}
+
+.navLinks ul li a {
+    color: blue;
+    font-size: 22px;
+    padding: 10px 0;
+   
+    
+}
+
+.navLinks ul li a:hover {
+    border-bottom: 2px solid blue;
+}
+
+@media screen and(max-width:9911px) {}
+
+@media screen and(max-width:767) {
+    .navbar {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .navLinks {
+        padding-top: 10px;
+    }
+
+    .navLinks ul {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .navLinks ul li {
+        margin: 10px 0;
+    }
+}
+.section2{
+    background-color:#0693e3;;
+    color: aliceblue;
+   
+}
+.section1{
+background-color: rgb(169, 180, 180);
+}
+.section4{
+    background-color:#136bb3;
+}
+.contact{
+    background-color: #55a187;
+}
+.section5{
+    background-color: black;
+
+}

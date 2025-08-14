@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+} 
+.jc-end{
+    justify-content: flex-end;
+}
+.jc-center{
+    justify-content: center;
+}
+.topper{
+    background-color: black;
+    padding: 10px 0;
+}
+.topper .container p{
+    color: red;
+    text-align: center;
+    font-size: 15px;
+}
+/* <.....navbar.....> */
+nav{
+    background-color: beige;
+    padding: 20px 0;
+}
+.navbarbrand{
+    font-size: 30px;
+    color: aliceblue;
+    text-shadow: 3px 0 0 rgb(0,0,0);
+    letter-spacing: 5px;
+    font-style: italic;
+}
